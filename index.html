@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="hi-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sehore Skill Academy - Future-Ready Skills</title>
+    <meta name="description" content="Learn Coding, AI, Game Development & more at Sehore Skill Academy. Guaranteed job placement support for students from class 6th to college.">
+    
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'poppins': ['Poppins', 'sans-serif']
+                    },
+                    colors: {
+                        primary: '#6366f1',
+                        secondary: '#f59e0b',
+                        accent: '#10b981',
+                        danger: '#ef4444'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-inter bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <h1 class="text-2xl font-bold text-primary font-poppins">
+                            <i class="fas fa-graduation-cap mr-2"></i>
+                            Sehore Skill Academy
+                        </h1>
+                    </div>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link text-primary hover:text-secondary px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                        <a href="#courses" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Courses</a>
+                        <a href="#career" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Career Guidance</a>
+                        <a href="#jobs" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">Jobs & Placement</a>
+                        <a href="#about" class="nav-link text-gray-700 hover:text-primary px-3 py-2 rounded-md text-sm font-medium transition-colors">About Us</a>
+                        <a href="#contact" class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                    </div>
+                </div>
+                
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button type="button" id="mobile-menu-btn" class="text-gray-700 hover:text-primary focus:outline-none focus:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 bg-white border-t">
+                <a href="#home" class="block px-3 py-2 text-primary font-medium">Home</a>
+                <a href="#courses" class="block px-3 py-2 text-gray-700 hover:text-primary">Courses</a>
+                <a href="#career" class="block px-3 py-2 text-gray-700 hover:text-primary">Career Guidance</a>
+                <a href="#jobs" class="block px-3 py-2 text-gray-700 hover:text-primary">Jobs & Placement</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-primary">About Us</a>
+                <a href="#contact" class="block px-3 py-2 bg-primary text-white rounded-md mx-3">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-16 bg-gradient-to-br from-primary via-indigo-600 to-purple-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in-up">
+                    <h2 class="text-4xl lg:text-6xl font-bold font-poppins mb-6 leading-tight">
+                        Future-Ready Skills
+                        <span class="block text-secondary">Coding, AI, Game Development</span>
+                        <span class="block text-2xl lg:text-3xl font-medium mt-2">School syllabus se aage!</span>
+                    </h2>
+                    <p class="text-xl lg:text-2xl mb-8 text-indigo-100">
+                        Transform your future with cutting-edge skills. From Class 6 to College - we've got you covered!
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#courses" class="cta-button bg-secondary hover:bg-amber-500 text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center">
+                            <i class="fas fa-rocket mr-2"></i>
+                            Enroll Now
+                        </a>
+                        <a href="#demo" class="bg-transparent border-2 border-white hover:bg-white hover:text-primary text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 inline-flex items-center justify-center">
+                            <i class="fas fa-play mr-2"></i>
+                            Get Free Demo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="animate-fade-in-right">
+                    <div class="relative">
+                        <div class="hero-image-container bg-white/10 backdrop-blur-sm rounded-3xl p-8">
+                            <div class="grid grid-cols-2 gap-4 mb-6">
+                                <div class="bg-secondary/20 p-4 rounded-xl text-center">
+                                    <i class="fas fa-code text-3xl text-secondary mb-2"></i>
+                                    <p class="font-semibold">Coding</p>
+                                </div>
+                                <div class="bg-accent/20 p-4 rounded-xl text-center">
+                                    <i class="fas fa-robot text-3xl text-accent mb-2"></i>
+                                    <p class="font-semibold">AI Tools</p>
+                                </div>
+                                <div class="bg-purple-400/20 p-4 rounded-xl text-center">
+                                    <i class="fas fa-gamepad text-3xl text-purple-300 mb-2"></i>
+                                    <p class="font-semibold">Gaming</p>
+                                </div>
+                                <div class="bg-pink-400/20 p-4 rounded-xl text-center">
+                                    <i class="fas fa-globe text-3xl text-pink-300 mb-2"></i>
+                                    <p class="font-semibold">Web Dev</p>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-2xl font-bold">1000+ Students Trained</p>
+                                <p class="text-indigo-200">95% Job Placement Rate</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl lg:text-4xl font-bold text-gray-900 font-poppins mb-4">
+                    Why Choose Sehore Skill Academy?
+                </h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    हमारे साथ अपना भविष्य बनाएं - modern skills के साथ!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Benefit 1 -->
+                <div class="benefit-card bg-gradient-to-br from-blue-50 to-indigo-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-robot text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">AI Tools Exposure</h4>
+                    <p class="text-gray-700 text-center">ChatGPT, Canva, AI Art tools सीखें और future-ready बनें!</p>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="benefit-card bg-gradient-to-br from-green-50 to-emerald-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-globe text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">Build Your Own Website</h4>
+                    <p class="text-gray-700 text-center">अपना personal portfolio बनाएं और online presence create करें!</p>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="benefit-card bg-gradient-to-br from-purple-50 to-purple-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-gamepad text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">Game Development</h4>
+                    <p class="text-gray-700 text-center">Programming के साथ logic & problem solving skills develop करें!</p>
+                </div>
+                
+                <!-- Benefit 4 -->
+                <div class="benefit-card bg-gradient-to-br from-yellow-50 to-amber-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-star text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">Fun Learning</h4>
+                    <p class="text-gray-700 text-center">Visual classes, mini projects, interactive quizzes के साथ मजेदार तरीके से सीखें!</p>
+                </div>
+                
+                <!-- Benefit 5 -->
+                <div class="benefit-card bg-gradient-to-br from-red-50 to-pink-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-pink-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-certificate text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">Certificates</h4>
+                    <p class="text-gray-700 text-center">हर course के बाद certificate मिलता है - resume में add करें!</p>
+                </div>
+                
+                <!-- Benefit 6 -->
+                <div class="benefit-card bg-gradient-to-br from-teal-50 to-cyan-100 p-6 rounded-2xl hover:shadow-lg transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="w-16 h-16 bg-teal-600 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-rupee-sign text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-3 text-center">Affordable Fees</h4>
+                    <p class="text-gray-700 text-center">Small towns के लिए pocket-friendly fees - quality education सबके लिए!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Courses Preview -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl lg:text-4xl font-bold text-gray-900 font-poppins mb-4">
+                    Popular Courses
+                </h3>
+                <p class="text-xl text-gray-600">
+                    Class 6th से College तक - सभी के लिए कुछ न कुछ!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Course Card 1 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="bg-gradient-to-r from-primary to-indigo-600 p-6 text-white">
+                        <i class="fas fa-magic text-3xl mb-3"></i>
+                        <h4 class="text-xl font-bold">Junior Computer Wizards</h4>
+                        <p class="text-indigo-200">Class 6-10</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Basic computer skills से शुरुआत करें - coding का first step!</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-primary">₹1000</span>
+                            <span class="text-gray-500">1.5 Months</span>
+                        </div>
+                        <a href="#courses" class="w-full bg-primary hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-lg transition-colors inline-block text-center">
+                            Enroll Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 2 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="bg-gradient-to-r from-accent to-green-600 p-6 text-white">
+                        <i class="fas fa-globe text-3xl mb-3"></i>
+                        <h4 class="text-xl font-bold">Web Wizard</h4>
+                        <p class="text-green-200">All Ages</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">Build professional websites - अपनी creativity को दुनिया को दिखाएं!</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-accent">₹1200-1800</span>
+                            <span class="text-gray-500">3 Months</span>
+                        </div>
+                        <a href="#courses" class="w-full bg-accent hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition-colors inline-block text-center">
+                            Enroll Now
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Course Card 3 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1">
+                    <div class="bg-gradient-to-r from-purple-600 to-pink-600 p-6 text-white">
+                        <i class="fas fa-gamepad text-3xl mb-3"></i>
+                        <h4 class="text-xl font-bold">Game Builder Bootcamp</h4>
+                        <p class="text-purple-200">Age 10+</p>
+                    </div>
+                    <div class="p-6">
+                        <p class="text-gray-600 mb-4">अपना game बनाएं - programming के साथ creativity combine करें!</p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-2xl font-bold text-purple-600">₹2000</span>
+                            <span class="text-gray-500">2 Months</span>
+                        </div>
+                        <a href="#courses" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-lg transition-colors inline-block text-center">
+                            Enroll Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="#courses" class="bg-secondary hover:bg-amber-500 text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 inline-flex items-center">
+                    <i class="fas fa-list mr-2"></i>
+                    View All Courses
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories -->
+    <section class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl lg:text-4xl font-bold font-poppins mb-4">
+                    Success Stories
+                </h3>
+                <p class="text-xl text-indigo-200">
+                    हमारे students की success ही हमारी पहचान है!
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold">Raj Kumar</h5>
+                            <p class="text-indigo-200 text-sm">Software Developer</p>
+                        </div>
+                    </div>
+                    <p class="text-indigo-100 mb-4">"Web Development course के बाद मुझे Indore में job मिल गई। Salary ₹25,000 है!"</p>
+                    <div class="flex text-secondary">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold">Priya Sharma</h5>
+                            <p class="text-indigo-200 text-sm">Content Creator</p>
+                        </div>
+                    </div>
+                    <p class="text-indigo-100 mb-4">"YouTube course से मेरा channel 10K subscribers तक पहुंच गया। Monthly ₹15,000 earn कर रही हूं!"</p>
+                    <div class="flex text-secondary">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 hover:bg-white/20 transition-all duration-300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-pink-600 rounded-full flex items-center justify-center mr-3">
+                            <i class="fas fa-user text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold">Arun Patel</h5>
+                            <p class="text-indigo-200 text-sm">Data Entry Operator</p>
+                        </div>
+                    </div>
+                    <p class="text-indigo-100 mb-4">"CCC+DCA course complete करके local hospital में job मिली। अब family को support कर सकता हूं!"</p>
+                    <div class="flex text-secondary">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-secondary mb-2">1000+</div>
+                        <p class="text-indigo-200">Students Trained</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-secondary mb-2">95%</div>
+                        <p class="text-indigo-200">Job Placement Rate</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-secondary mb-2">₹15K+</div>
+                        <p class="text-indigo-200">Average Starting Salary</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-secondary">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h3 class="text-3xl lg:text-4xl font-bold text-white font-poppins mb-4">
+                Ready to Transform Your Future?
+            </h3>
+            <p class="text-xl text-amber-100 mb-8">
+                आज ही enroll करें और अपने career को next level पर ले जाएं!
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#courses" class="bg-white hover:bg-gray-100 text-secondary font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 inline-flex items-center justify-center">
+                    <i class="fas fa-rocket mr-2"></i>
+                    Start Learning Today
+                </a>
+                <a href="#contact" class="bg-transparent border-2 border-white hover:bg-white hover:text-secondary text-white font-bold py-4 px-8 rounded-full text-lg transition-all duration-300 inline-flex items-center justify-center">
+                    <i class="fas fa-phone mr-2"></i>
+                    Call Us Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <!-- Academy Info -->
+                <div>
+                    <h4 class="text-xl font-bold mb-4 font-poppins">
+                        <i class="fas fa-graduation-cap mr-2 text-primary"></i>
+                        Sehore Skill Academy
+                    </h4>
+                    <p class="text-gray-400 mb-4">
+                        Future-ready skills for modern careers. हमारे साथ अपना भविष्य संवारें।
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#courses" class="text-gray-400 hover:text-white transition-colors">All Courses</a></li>
+                        <li><a href="#career" class="text-gray-400 hover:text-white transition-colors">Career Guidance</a></li>
+                        <li><a href="#jobs" class="text-gray-400 hover:text-white transition-colors">Job Placement</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#demo" class="text-gray-400 hover:text-white transition-colors">Free Demo</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Popular Courses -->
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Popular Courses</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Web Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Game Development</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">AI Tools Training</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Content Creation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">CCC + DCA</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">Contact Info</h5>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-primary mr-3"></i>
+                            <p class="text-gray-400">Sehore, Madhya Pradesh</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-primary mr-3"></i>
+                            <p class="text-gray-400">+91 98765 43210</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-primary mr-3"></i>
+                            <p class="text-gray-400">info@sehoreskillacademy.com</p>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-clock text-primary mr-3"></i>
+                            <p class="text-gray-400">Mon-Sat: 9AM-7PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                    © 2024 Sehore Skill Academy. All rights reserved. 
+                    <span class="text-primary">Made with ❤️ for students</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
